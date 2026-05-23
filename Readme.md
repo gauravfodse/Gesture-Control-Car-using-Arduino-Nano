@@ -7,15 +7,14 @@ This project uses **Arduino Nano, RF communication, accelerometer/gesture input,
 ---
 
 ## 📷 Project Images
-
 ### Gesture Control Car
-![Gesture Control Car](ScreenShort/receiver(car).png)
-receiver(car).png
+![Gesture Control Car](screenshort/receiver(car).png)
+
 ### Gesture Control Glove Controller
-![Gesture Controller](ScreenShort/transmitter.png)
+![Gesture Controller](screenshort/transmitter.png)
 
 ### Complete Project Setup
-![Project Setup](screenshort\Full Poject.png)
+![Project Setup](screenshort/Full%20Poject.png)
 
 ---
 
